@@ -1,3 +1,5 @@
+![ioc-extractor, by Hosam Dyab](docs/banner.webp)
+
 # ioc-extractor
 
 [![CI](https://github.com/HosamDyab/ioc-extractor/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/ioc-extractor/actions/workflows/ci.yml)
@@ -49,6 +51,10 @@ flowchart LR
 ## Limits
 
 The tool reads text and does not judge it: a legitimate site mentioned in a report is extracted too, so review the list before blocking anything. Domains with an ending that is also a file type, such as `.zip` or `.py`, are only found inside URLs. PDF files must be converted first, for example with `pdftotext`.
+
+## Tests
+
+![Test run of ioc-extractor, shortened](docs/tests.webp)
 
 ## Development
 
