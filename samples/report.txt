@@ -1,0 +1,9 @@
+Incident summary (fictional)
+
+The user opened invoice_2026.docm, which downloaded a payload from
+hxxps://update-check[.]example/files/stage2.bin and started powershell.exe (T1059.001).
+The implant contacted 203[.]0[.]113[.]77 and backup.c2-node[.]example every 60 seconds.
+Phishing mail was sent from billing[@]payments-portal[.]example to staff on 10.20.0.15.
+
+SHA-256: 9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08
+Initial access is likely related to CVE-2021-44228.

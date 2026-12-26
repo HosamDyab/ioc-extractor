@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ioc-extractor"
+description = "Extracts indicators of compromise from reports and exports STIX 2.1"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hosam Dyab" }]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+ioc-extractor = "ioc_extractor.cli:main"
+
+[tool.setuptools]
+packages = ["ioc_extractor"]
+
+[tool.setuptools.dynamic]
+version = { attr = "ioc_extractor.__version__" }
+
+[tool.ruff]
+line-length = 125
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
