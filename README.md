@@ -4,6 +4,8 @@
 
 Turns an incident report into machine-readable indicators of compromise: URLs, domains, IP addresses, e-mail addresses, hashes, CVEs and MITRE ATT&CK techniques. Exports STIX 2.1 for MISP, OpenCTI or a SIEM. No dependencies.
 
+![ioc-extractor running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
